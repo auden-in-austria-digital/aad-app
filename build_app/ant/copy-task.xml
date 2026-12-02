@@ -283,6 +283,10 @@
             <include name="*0184.xml"/>
             <include name="*0185.xml"/>
             <include name="*0186.xml"/>
+            <include name="*0187.xml"/>
+            <include name="*0188.xml"/>
+            <include name="*0189.xml"/>
+            <include name="*0190.xml"/>
         </fileset>
     </move>
 
