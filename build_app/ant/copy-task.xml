@@ -288,6 +288,8 @@
             <include name="*0189.xml"/>
             <include name="*0190.xml"/>
             <include name="*0191.xml"/>
+            <include name="*0192.xml"/>
+            <include name="*0194.xml"/>
         </fileset>
     </move>
 
